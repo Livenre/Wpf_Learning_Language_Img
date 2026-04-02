@@ -1,0 +1,6 @@
+Stop, Back, Step, Plan, Work, Text, User, Date, Name, 
+Number, Day, Hand, Word, Sound, Group, Part, Power,
+Water, Food, Tree, Road, Town, Park, House, Board,
+Table, Glass, Dog, Wolf, Duck, Fish, Frog, Apple,
+Fruit, Berry, Sugar, Salt, Bun, Milk, Yogurt, Butter,
+Soup, Tea, Cold, Warm, Hot, Dark, Hard, Soft, Long

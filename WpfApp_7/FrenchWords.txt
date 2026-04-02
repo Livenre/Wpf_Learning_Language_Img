@@ -1,0 +1,6 @@
+Stop, Retour, Pas, Plan, Travail, Texte, Auteur, Date, Nom,
+Nombre, Jour, Main, Mot, Son, Groupe, Partie, Force, Eau,
+Nourriture, Arbre, Route, Ville, Parc, Maison, Planche, Table,
+Verre, Chien, Loup, Canard, Poisson, Grenouille, Pomme, Fruit,
+Baie, Sucre, Sel, Brioche, Lait, Yaourt, Beurre, Soupe, The,
+Froid, Chaud, Chaleur, Sombre, Dur, Mou, Long
